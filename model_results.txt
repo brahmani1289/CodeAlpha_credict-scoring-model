@@ -1,0 +1,23 @@
+Logistic Regression Report:
+              precision    recall  f1-score   support
+
+           0       0.46      0.64      0.54        59
+           1       0.82      0.69      0.75       141
+
+    accuracy                           0.68       200
+   macro avg       0.64      0.67      0.64       200
+weighted avg       0.72      0.68      0.69       200
+
+ROC-AUC: 0.6660055295107585
+
+Random Forest Report:
+              precision    recall  f1-score   support
+
+           0       0.74      0.42      0.54        59
+           1       0.80      0.94      0.86       141
+
+    accuracy                           0.79       200
+   macro avg       0.77      0.68      0.70       200
+weighted avg       0.78      0.79      0.76       200
+
+ROC-AUC: 0.6799495131626397
